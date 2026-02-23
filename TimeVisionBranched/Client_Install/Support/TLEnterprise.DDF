@@ -1,0 +1,43 @@
+.OPTION EXPLICIT
+.Set Cabinet=off
+.Set Compress=off
+.Set MaxDiskSize=CDROM
+.Set ReservePerCabinetSize=6144
+.Set DiskDirectoryTemplate=".."
+.Set CompressionType=MSZIP
+.Set CompressionLevel=7
+.Set CompressionMemory=21
+.Set CabinetNameTemplate="TLEnterprise2021.CAB"
+"Setup.Lst"
+"setup.exe"
+.Set Cabinet=on
+.Set Compress=on
+"TLEnterprise2021.exe"
+"msvbvm60.dll"
+"OLEAUT32.DLL"
+"OLEPRO32.DLL"
+"ASYCFILT.DLL"
+"STDOLE2.TLB"
+"COMCAT.DLL"
+"ActBar.ocx"
+"MSSTDFMT.DLL"
+"craxdrt.dll"
+"Actbar2.ocx"
+"SPR32X30.ocx"
+"mfc42.dll"
+"MSVCRT.DLL"
+"MSMASK32.OCX"
+"SSLstBar.ocx"
+"SSPng2.dll"
+"COMCTL32.OCX"
+"TABCTL32.OCX"
+"COMCT232.OCX"
+"SSCALA32.OCX"
+"SSFM1032.DLL"
+"MSCOMCT2.OCX"
+"COMDLG32.OCX"
+"MSCAL.OCX"
+"MDAC_TYP.EXE"
+"SETUP1.EXE"
+"VB6STKIT.DLL"
+"ST6UNST.EXE"

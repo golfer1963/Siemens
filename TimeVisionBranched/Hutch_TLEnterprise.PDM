@@ -1,0 +1,153 @@
+[Root]
+Most Recent Package=Standard Setup Package 1
+
+
+[Package|Standard Setup Package 1|Root]
+SubWizProgID=PDWizard.SetupPkgSubWiz
+BuildFolder=C:\Production_TimeVision\TimeVision\TimeVisionBranched\Package (2)
+
+[Package|Standard Setup Package 1|Configure DAO ISAMs]
+Applicable=No
+
+[Package|Standard Setup Package 1|Configure DAO ODBC]
+JetWorkspace=
+ODBCDirect=
+
+[Package|Standard Setup Package 1|Files Found]
+
+[Package|Standard Setup Package 1|Files Released]
+
+[Package|Standard Setup Package 1|Missing Dependency Information]
+C:\Active bar 2\actbar2.ocx=
+C:\Windows\SysWOW64\ActBar.ocx=
+C:\Program Files (x86)\Common Files\System\ado\msado21.tlb=
+C:\Program Files (x86)\TimeVision\msstdfmt.dll=
+
+[Package|Standard Setup Package 1|Out-of-Date Dependency Information]
+C:\Windows\System32\SSPng2.dll=
+C:\Windows\SysWOW64\COMCT332.OCX=
+C:\Windows\SysWOW64\MSCOMCTL.OCX=
+C:\Windows\SysWOW64\MSCAL.OCX=
+
+[Package|Standard Setup Package 1|Files Added]
+
+[Package|Standard Setup Package 1|Files Removed]
+c:\windows\syswow64\actbar.ocx=
+c:\active bar 2\actbar2.ocx=
+c:\windows\syswow64\comct232.ocx=
+c:\windows\syswow64\comct332.ocx=
+c:\windows\syswow64\comctl32.ocx=
+c:\windows\syswow64\mscal.ocx=
+c:\windows\syswow64\mscomct2.ocx=
+c:\windows\syswow64\mscomctl.ocx=
+c:\windows\syswow64\mscomm32.ocx=
+c:\windows\syswow64\msmask32.ocx=
+c:\program files (x86)\infragistics\calendar widgets\sscala32.ocx=
+c:\program files (x86)\spread30\bin\spr32x30.ocx=
+c:\windows\syswow64\tabctl32.ocx=
+
+[Package|Standard Setup Package 1|Files In Project]
+C:\Users\My DELL\Desktop\TLEnterprise24_12_26.exe=Yes
+C:\Windows\System32\msvbvm60.dll=Yes
+C:\Windows\System32\oleaut32.dll=Yes
+C:\Windows\System32\olepro32.dll=Yes
+C:\Windows\System32\asycfilt.dll=Yes
+C:\Windows\System32\stdole2.tlb=Yes
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=Yes
+C:\Program Files (x86)\Common Files\System\ado\msador15.dll=Yes
+C:\Program Files (x86)\TimeVision\msstdfmt.dll=Yes
+C:\Program Files (x86)\Common Files\System\ado\msado21.tlb=Yes
+C:\Windows\SysWOW64\MSMASK32.OCX=No
+C:\Windows\SysWOW64\COMCT232.OCX=No
+C:\Windows\SysWOW64\MSCAL.OCX=No
+C:\Windows\SysWOW64\TABCTL32.OCX=No
+C:\Windows\SysWOW64\COMDLG32.OCX=Yes
+C:\Windows\SysWOW64\COMCTL32.OCX=No
+C:\Windows\SysWOW64\MSCOMCTL.OCX=No
+C:\Windows\SysWOW64\MSCOMCT2.OCX=No
+C:\Windows\SysWOW64\COMCT332.OCX=No
+C:\Windows\SysWOW64\MSCOMM32.OCX=No
+C:\Program Files (x86)\Infragistics\Calendar Widgets\SSCALA32.OCX=No
+C:\Windows\System32\mfc42.dll=Yes
+C:\Windows\System32\msvcrt.dll=Yes
+C:\Windows\System32\SSFM1032.DLL=Yes
+C:\Windows\SysWOW64\ActBar.ocx=No
+C:\Active bar 2\actbar2.ocx=No
+C:\Sheridan\ActiveListBar\SSLstBar.ocx=Yes
+C:\Windows\System32\SSPng2.dll=Yes
+C:\Program Files (x86)\Spread30\BIN\SPR32X30.ocx=No
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=Yes
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=Yes
+C:\Windows\System32\VB6STKIT.DLL=Yes
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=Yes
+
+[Package|Standard Setup Package 1|Configure Registry Files]
+Applicable=No
+
+[Package|Standard Setup Package 1|Configure Remote Servers]
+Applicable=No
+
+[Package|Standard Setup Package 1|Install Locations]
+C:\Users\My DELL\Desktop\TLEnterprise24_12_26.exe=$(AppPath)
+C:\Windows\System32\msvbvm60.dll=$(WinSysPathSysFile)
+C:\Windows\System32\oleaut32.dll=$(WinSysPathSysFile)
+C:\Windows\System32\olepro32.dll=$(WinSysPathSysFile)
+C:\Windows\System32\asycfilt.dll=$(WinSysPathSysFile)
+C:\Windows\System32\stdole2.tlb=$(WinSysPathSysFile)
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=$(WinSysPathSysFile)
+C:\Program Files (x86)\Common Files\System\ado\msador15.dll=$(CommonFilesSys)\ADO
+C:\Program Files (x86)\TimeVision\msstdfmt.dll=$(WinSysPath)
+C:\Program Files (x86)\Common Files\System\ado\msado21.tlb=$(WinSysPath)
+C:\Windows\SysWOW64\MSMASK32.OCX=$(WinSysPath)
+C:\Windows\SysWOW64\COMCT232.OCX=$(WinSysPath)
+C:\Windows\SysWOW64\MSCAL.OCX=$(WinSysPath)
+C:\Windows\SysWOW64\TABCTL32.OCX=$(WinSysPath)
+C:\Windows\SysWOW64\COMDLG32.OCX=$(WinSysPath)
+C:\Windows\SysWOW64\COMCTL32.OCX=$(WinSysPath)
+C:\Windows\SysWOW64\MSCOMCTL.OCX=$(WinSysPath)
+C:\Windows\SysWOW64\MSCOMCT2.OCX=$(WinSysPath)
+C:\Windows\SysWOW64\COMCT332.OCX=$(WinSysPath)
+C:\Windows\SysWOW64\MSCOMM32.OCX=$(WinSysPath)
+C:\Program Files (x86)\Infragistics\Calendar Widgets\SSCALA32.OCX=$(WinSysPath)
+C:\Windows\System32\mfc42.dll=$(WinSysPathSysFile)
+C:\Windows\System32\msvcrt.dll=$(WinSysPathSysFile)
+C:\Windows\System32\SSFM1032.DLL=$(WinSysPathSysFile)
+C:\Windows\SysWOW64\ActBar.ocx=$(WinSysPath)
+C:\Active bar 2\actbar2.ocx=$(WinSysPath)
+C:\Sheridan\ActiveListBar\SSLstBar.ocx=$(WinSysPath)
+C:\Windows\System32\SSPng2.dll=$(WinSysPath)
+C:\Program Files (x86)\Spread30\BIN\SPR32X30.ocx=$(WinSysPath)
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=$(AppPath)
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=$(WinPath)
+C:\Windows\System32\VB6STKIT.DLL=$(WinSysPathSysFile)
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=$(WinPath)
+
+[Package|Standard Setup Package 1|Configure Shared Files]
+Applicable=Yes
+C:\Users\My DELL\Desktop\TLEnterprise24_12_26.exe=No
+
+[Package|Standard Setup Package 1|Distribution]
+Type=single
+Size=
+Title=Time Vision
+
+[Package|Standard Setup Package 1|IconGroups]
+Group0=Time Vision
+PrivateGroup0=True
+Parent0=$(Programs)
+
+[Package|Standard Setup Package 1|Time Vision]
+Icon1=TLEnterprise24_12_26.exe
+Title1=Time Vision
+StartIn1=$(AppPath)
+Key1=Icon1
+
+[Package|Standard Setup Package 1|Package]
+PackageFolder=C:\Production_TimeVision\TimeVision\TimeVisionBranched\Package (2)
+ProjectFolder=C:\Production_TimeVision\TimeVision\TimeVisionBranched
+ServerSideCab=
+File1=C:\Production_TimeVision\TimeVision\TimeVisionBranched\Package (2)\setup.exe
+File2=C:\Production_TimeVision\TimeVision\TimeVisionBranched\Package (2)\Setup.Lst
+File3=C:\Production_TimeVision\TimeVision\TimeVisionBranched\Package (2)\TLEnterprise24_12_26.CAB
+Handler1=PDWizard.FolderDplySubWiz
+Handler2=PDWizard.WebPostDplySubWiz
